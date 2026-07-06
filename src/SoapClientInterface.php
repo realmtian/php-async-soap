@@ -26,7 +26,7 @@ interface SoapClientInterface
      * @param array  $outputHeaders     If supplied, this array will be filled with the headers from the SOAP response.
      * @return mixed                    The eventual value of promise returned from callAsync.
      */
-    public function call($name, array $arguments, array $options = null, $inputHeaders = null, array &$outputHeaders = null);
+    public function call($name, array $arguments, ?array $options = null, $inputHeaders = null, ?array &$outputHeaders = null);
 
     /**
      * Asynchronous SOAP call.
@@ -41,5 +41,5 @@ interface SoapClientInterface
      * @param array  $outputHeaders     If supplied, this array will be filled with the headers from the SOAP response.
      * @return mixed                    A promise object whose behavior conforms to https://promisesaplus.com.
      */
-    public function callAsync($name, array $arguments, array $options = null, $inputHeaders = null, array &$outputHeaders = null);
+    public function callAsync($name, array $arguments, ?array $options = null, $inputHeaders = null, ?array &$outputHeaders = null);
 }
